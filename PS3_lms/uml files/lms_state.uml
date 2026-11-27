@@ -1,0 +1,1679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XPD:PROJECT xmlns:XPD="http://www.staruml.com" version="1">
+<XPD:HEADER>
+<XPD:SUBUNITS>
+</XPD:SUBUNITS>
+<XPD:PROFILES>
+<XPD:PROFILE>UMLStandard</XPD:PROFILE>
+</XPD:PROFILES>
+</XPD:HEADER>
+<XPD:BODY>
+<XPD:OBJ name="DocumentElement" type="UMLProject" guid="PRJ000000000000000000001">
+<XPD:ATTR name="Title" type="string">Library Management System</XPD:ATTR>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLModel" guid="MDL000000000000000000001">
+<XPD:ATTR name="Name" type="string">Library Management System Model</XPD:ATTR>
+<XPD:REF name="Namespace">PRJ000000000000000000001</XPD:REF>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLStateMachine" guid="STM000000000000000000001">
+<XPD:ATTR name="Name" type="string">Library Management Lifecycle</XPD:ATTR>
+<XPD:REF name="Namespace">MDL000000000000000000001</XPD:REF>
+<XPD:OBJ name="Top" type="UMLCompositeState" guid="TOP000000000000000000001">
+<XPD:ATTR name="Name" type="string">Top</XPD:ATTR>
+<XPD:ATTR name="#Subvertices" type="integer">28</XPD:ATTR>
+<XPD:OBJ name="Subvertices[0]" type="UMLPseudostate" guid="NOD000000000000000000001">
+<XPD:ATTR name="Name" type="string">Start</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkInitial</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[1]" type="UMLState" guid="NOD000000000000000000002">
+<XPD:ATTR name="Name" type="string">User Login</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000001">
+<XPD:ATTR name="Name" type="string">validate credentials</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[2]" type="UMLState" guid="NOD000000000000000000003">
+<XPD:ATTR name="Name" type="string">Login Failed</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="DoActivities[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000002">
+<XPD:ATTR name="Name" type="string">show error</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[3]" type="UMLState" guid="NOD000000000000000000004">
+<XPD:ATTR name="Name" type="string">Main Menu</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000003">
+<XPD:ATTR name="Name" type="string">show operations</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[4]" type="UMLState" guid="NOD000000000000000000005">
+<XPD:ATTR name="Name" type="string">Search Book</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000004">
+<XPD:ATTR name="Name" type="string">enter details</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[5]" type="UMLPseudostate" guid="NOD000000000000000000006">
+<XPD:ATTR name="Name" type="string">Book Found?</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkChoice</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[6]" type="UMLState" guid="NOD000000000000000000007">
+<XPD:ATTR name="Name" type="string">Book Not Found</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[7]" type="UMLState" guid="NOD000000000000000000008">
+<XPD:ATTR name="Name" type="string">View Book Details</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[8]" type="UMLPseudostate" guid="NOD000000000000000000009">
+<XPD:ATTR name="Name" type="string">Issue Book?</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkChoice</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[9]" type="UMLState" guid="NOD000000000000000000010">
+<XPD:ATTR name="Name" type="string">Check Member Eligibility</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000005">
+<XPD:ATTR name="Name" type="string">validate membership</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="DoActivities[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000006">
+<XPD:ATTR name="Name" type="string">check dues</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[10]" type="UMLPseudostate" guid="NOD000000000000000000011">
+<XPD:ATTR name="Name" type="string">Eligible?</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkChoice</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[11]" type="UMLState" guid="NOD000000000000000000012">
+<XPD:ATTR name="Name" type="string">Issue Denied</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000007">
+<XPD:ATTR name="Name" type="string">show message</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[12]" type="UMLState" guid="NOD000000000000000000013">
+<XPD:ATTR name="Name" type="string">Check Book Availability</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000008">
+<XPD:ATTR name="Name" type="string">check book count</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[13]" type="UMLPseudostate" guid="NOD000000000000000000014">
+<XPD:ATTR name="Name" type="string">Available?</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkChoice</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[14]" type="UMLState" guid="NOD000000000000000000015">
+<XPD:ATTR name="Name" type="string">Book Not Available</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[15]" type="UMLState" guid="NOD000000000000000000016">
+<XPD:ATTR name="Name" type="string">Issue Book</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000009">
+<XPD:ATTR name="Name" type="string">update book count</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[16]" type="UMLState" guid="NOD000000000000000000017">
+<XPD:ATTR name="Name" type="string">Book Issued</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000010">
+<XPD:ATTR name="Name" type="string">show confirmation</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[17]" type="UMLState" guid="NOD000000000000000000018">
+<XPD:ATTR name="Name" type="string">Check Book Details</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000011">
+<XPD:ATTR name="Name" type="string">validate</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[18]" type="UMLPseudostate" guid="NOD000000000000000000019">
+<XPD:ATTR name="Name" type="string">Within the due date?</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkChoice</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[19]" type="UMLState" guid="NOD000000000000000000020">
+<XPD:ATTR name="Name" type="string">Fine Calculation</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="DoActivities[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000012">
+<XPD:ATTR name="Name" type="string">calculate fine</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[20]" type="UMLState" guid="NOD000000000000000000021">
+<XPD:ATTR name="Name" type="string">Accept Return</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000013">
+<XPD:ATTR name="Name" type="string">update return</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[21]" type="UMLState" guid="NOD000000000000000000022">
+<XPD:ATTR name="Name" type="string">Book Returned</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000014">
+<XPD:ATTR name="Name" type="string">show confirmation</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[22]" type="UMLFinalState" guid="NOD000000000000000000023">
+<XPD:ATTR name="Name" type="string">Final</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[23]" type="UMLPseudostate" guid="NOD000000000000000000024">
+<XPD:ATTR name="Name" type="string">Start</XPD:ATTR>
+<XPD:ATTR name="PseudostateKind" type="UMLPseudostateKind">pkInitial</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[24]" type="UMLState" guid="NOD000000000000000000025">
+<XPD:ATTR name="Name" type="string">Add Book</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000015">
+<XPD:ATTR name="Name" type="string">enter details</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[25]" type="UMLState" guid="NOD000000000000000000026">
+<XPD:ATTR name="Name" type="string">Update Book</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000016">
+<XPD:ATTR name="Name" type="string">modify details</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[26]" type="UMLState" guid="NOD000000000000000000027">
+<XPD:ATTR name="Name" type="string">Delete Book</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="EntryActions[0]" type="UMLUninterpretedAction" guid="ACT000000000000000000017">
+<XPD:ATTR name="Name" type="string">remove book</XPD:ATTR>
+</XPD:OBJ>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="Subvertices[27]" type="UMLFinalState" guid="NOD000000000000000000028">
+<XPD:ATTR name="Name" type="string">Final</XPD:ATTR>
+<XPD:ATTR name="#EntryActions" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#DoActivities" type="integer">0</XPD:ATTR>
+<XPD:ATTR name="#ExitActions" type="integer">0</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Transitions" type="integer">30</XPD:ATTR>
+<XPD:OBJ name="Transitions[0]" type="UMLTransition" guid="TRN000000000000000000001">
+<XPD:REF name="Source">NOD000000000000000000001</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000002</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[1]" type="UMLTransition" guid="TRN000000000000000000002">
+<XPD:ATTR name="Name" type="string">invalid</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000002</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000003</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[2]" type="UMLTransition" guid="TRN000000000000000000003">
+<XPD:ATTR name="Name" type="string">try again</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000003</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000002</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[3]" type="UMLTransition" guid="TRN000000000000000000004">
+<XPD:ATTR name="Name" type="string">valid</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000002</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000004</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[4]" type="UMLTransition" guid="TRN000000000000000000005">
+<XPD:ATTR name="Name" type="string">search/view books</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000004</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000005</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[5]" type="UMLTransition" guid="TRN000000000000000000006">
+<XPD:REF name="Source">NOD000000000000000000005</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000006</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[6]" type="UMLTransition" guid="TRN000000000000000000007">
+<XPD:ATTR name="GuardCondition" type="string">No</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000006</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000007</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[7]" type="UMLTransition" guid="TRN000000000000000000008">
+<XPD:REF name="Source">NOD000000000000000000007</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000005</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[8]" type="UMLTransition" guid="TRN000000000000000000009">
+<XPD:ATTR name="GuardCondition" type="string">Yes</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000006</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000008</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[9]" type="UMLTransition" guid="TRN000000000000000000010">
+<XPD:REF name="Source">NOD000000000000000000008</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000009</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[10]" type="UMLTransition" guid="TRN000000000000000000011">
+<XPD:ATTR name="GuardCondition" type="string">No</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000009</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000005</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[11]" type="UMLTransition" guid="TRN000000000000000000012">
+<XPD:ATTR name="GuardCondition" type="string">Yes</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000009</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000010</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[12]" type="UMLTransition" guid="TRN000000000000000000013">
+<XPD:REF name="Source">NOD000000000000000000010</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000011</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[13]" type="UMLTransition" guid="TRN000000000000000000014">
+<XPD:ATTR name="GuardCondition" type="string">No</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000011</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000012</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[14]" type="UMLTransition" guid="TRN000000000000000000015">
+<XPD:ATTR name="GuardCondition" type="string">Yes</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000011</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000013</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[15]" type="UMLTransition" guid="TRN000000000000000000016">
+<XPD:REF name="Source">NOD000000000000000000013</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000014</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[16]" type="UMLTransition" guid="TRN000000000000000000017">
+<XPD:ATTR name="GuardCondition" type="string">No</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000014</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000015</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[17]" type="UMLTransition" guid="TRN000000000000000000018">
+<XPD:ATTR name="GuardCondition" type="string">Yes</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000014</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000016</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[18]" type="UMLTransition" guid="TRN000000000000000000019">
+<XPD:REF name="Source">NOD000000000000000000016</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000017</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[19]" type="UMLTransition" guid="TRN000000000000000000020">
+<XPD:ATTR name="Name" type="string">return book</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000004</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000018</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[20]" type="UMLTransition" guid="TRN000000000000000000021">
+<XPD:REF name="Source">NOD000000000000000000018</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000019</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[21]" type="UMLTransition" guid="TRN000000000000000000022">
+<XPD:ATTR name="GuardCondition" type="string">No</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000019</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000020</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[22]" type="UMLTransition" guid="TRN000000000000000000023">
+<XPD:REF name="Source">NOD000000000000000000020</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000021</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[23]" type="UMLTransition" guid="TRN000000000000000000024">
+<XPD:ATTR name="GuardCondition" type="string">Yes</XPD:ATTR>
+<XPD:REF name="Source">NOD000000000000000000019</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000021</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[24]" type="UMLTransition" guid="TRN000000000000000000025">
+<XPD:REF name="Source">NOD000000000000000000021</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000022</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[25]" type="UMLTransition" guid="TRN000000000000000000026">
+<XPD:REF name="Source">NOD000000000000000000022</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000023</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[26]" type="UMLTransition" guid="TRN000000000000000000027">
+<XPD:REF name="Source">NOD000000000000000000024</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000025</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[27]" type="UMLTransition" guid="TRN000000000000000000028">
+<XPD:REF name="Source">NOD000000000000000000025</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000026</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[28]" type="UMLTransition" guid="TRN000000000000000000029">
+<XPD:REF name="Source">NOD000000000000000000026</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000027</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Transitions[29]" type="UMLTransition" guid="TRN000000000000000000030">
+<XPD:REF name="Source">NOD000000000000000000027</XPD:REF>
+<XPD:REF name="Target">NOD000000000000000000028</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLStatechartDiagram" guid="DGM000000000000000000001">
+<XPD:ATTR name="Name" type="string">Library Management System</XPD:ATTR>
+<XPD:ATTR name="DefaultDiagram" type="boolean">True</XPD:ATTR>
+<XPD:REF name="DiagramOwner">MDL000000000000000000001</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLStatechartDiagramView" guid="DGV000000000000000000001">
+<XPD:REF name="Diagram">DGM000000000000000000001</XPD:REF>
+<XPD:ATTR name="#OwnedViews" type="integer">64</XPD:ATTR>
+<XPD:OBJ name="OwnedViews[0]" type="UMLPseudostateView" guid="NVW000000000000000000001">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">185</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">30</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">30</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000001</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[1]" type="UMLStateView" guid="NVW000000000000000000002">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">110</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000002</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000001">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000001">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">User Login</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000002">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000003">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[2]" type="UMLStateView" guid="NVW000000000000000000003">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">110</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">240</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000003</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000002">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000004">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Login Failed</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000005">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000006">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[3]" type="UMLStateView" guid="NVW000000000000000000004">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">110</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">350</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000004</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000003">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000007">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Main Menu</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000008">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000009">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[4]" type="UMLStateView" guid="NVW000000000000000000005">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">430</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000005</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000004">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000010">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Search Book</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000011">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000012">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[5]" type="UMLPseudostateView" guid="NVW000000000000000000006">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">490</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">240</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000006</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[6]" type="UMLStateView" guid="NVW000000000000000000007">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">400</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">340</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000007</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000005">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000013">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Book Not Found</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000014">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000015">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[7]" type="UMLStateView" guid="NVW000000000000000000008">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">650</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">340</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">190</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000008</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000006">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000016">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">View Book Details</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000017">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000018">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[8]" type="UMLPseudostateView" guid="NVW000000000000000000009">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">690</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">450</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000009</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[9]" type="UMLStateView" guid="NVW000000000000000000010">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">560</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">560</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">200</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">70</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000010</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000007">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000019">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Check Member Eligibility</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000020">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000021">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[10]" type="UMLPseudostateView" guid="NVW000000000000000000011">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">620</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">670</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000011</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[11]" type="UMLStateView" guid="NVW000000000000000000012">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">420</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">680</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">170</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000012</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000008">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000022">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Issue Denied</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000023">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000024">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[12]" type="UMLStateView" guid="NVW000000000000000000013">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">730</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">670</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">200</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">70</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000013</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000009">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000025">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Check Book Availability</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000026">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000027">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[13]" type="UMLPseudostateView" guid="NVW000000000000000000014">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">800</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">780</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000014</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[14]" type="UMLStateView" guid="NVW000000000000000000015">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">700</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">880</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000015</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000010">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000028">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Book Not Available</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000029">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000030">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[15]" type="UMLStateView" guid="NVW000000000000000000016">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">930</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">880</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">170</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000016</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000011">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000031">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Issue Book</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000032">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000033">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[16]" type="UMLStateView" guid="NVW000000000000000000017">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">930</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">990</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">170</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000017</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000012">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000034">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Book Issued</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000035">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000036">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[17]" type="UMLStateView" guid="NVW000000000000000000018">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1100</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">360</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">190</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000018</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000013">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000037">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Check Book Details</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000038">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000039">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[18]" type="UMLPseudostateView" guid="NVW000000000000000000019">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1160</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">470</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000019</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[19]" type="UMLStateView" guid="NVW000000000000000000020">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1090</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">580</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000020</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000014">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000040">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Fine Calculation</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000041">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000042">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[20]" type="UMLStateView" guid="NVW000000000000000000021">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1090</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">690</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000021</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000015">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000043">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Accept Return</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000044">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000045">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[21]" type="UMLStateView" guid="NVW000000000000000000022">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1090</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">800</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">60</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000022</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000016">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000046">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Book Returned</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000047">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000048">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[22]" type="UMLFinalStateView" guid="NVW000000000000000000023">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">1160</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">910</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">30</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">30</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000023</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[23]" type="UMLPseudostateView" guid="NVW000000000000000000024">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">120</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">1040</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">30</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">30</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000024</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[24]" type="UMLStateView" guid="NVW000000000000000000025">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">200</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">1080</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">170</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000025</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000017">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000049">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Add Book</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000050">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000051">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[25]" type="UMLStateView" guid="NVW000000000000000000026">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">420</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">1080</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">170</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000026</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000018">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000052">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Update Book</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000053">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000054">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[26]" type="UMLStateView" guid="NVW000000000000000000027">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">640</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">1080</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">170</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">50</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000027</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="CMP000000000000000000019">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LBL000000000000000000055">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Delete Book</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="LBL000000000000000000056">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LBL000000000000000000057">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[27]" type="UMLFinalStateView" guid="NVW000000000000000000028">
+<XPD:ATTR name="LineColor" type="string">clBlack</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00BBFDD0</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">860</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">1090</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">30</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">30</XPD:ATTR>
+<XPD:REF name="Model">NOD000000000000000000028</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[28]" type="UMLTextView" guid="TXV000000000000000000001">
+<XPD:ATTR name="Left" type="integer">175</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">84</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">22</XPD:ATTR>
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Start</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[29]" type="UMLTextView" guid="TXV000000000000000000002">
+<XPD:ATTR name="Left" type="integer">480</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">294</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">22</XPD:ATTR>
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Book Found?</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[30]" type="UMLTextView" guid="TXV000000000000000000003">
+<XPD:ATTR name="Left" type="integer">680</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">504</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">22</XPD:ATTR>
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Issue Book?</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[31]" type="UMLTextView" guid="TXV000000000000000000004">
+<XPD:ATTR name="Left" type="integer">610</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">724</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">22</XPD:ATTR>
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Eligible?</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[32]" type="UMLTextView" guid="TXV000000000000000000005">
+<XPD:ATTR name="Left" type="integer">790</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">834</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">22</XPD:ATTR>
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Available?</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[33]" type="UMLTextView" guid="TXV000000000000000000006">
+<XPD:ATTR name="Left" type="integer">1150</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">524</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">130</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">22</XPD:ATTR>
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Within the due date?</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[34]" type="UMLTransitionView" guid="TRV000000000000000000001">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">200,80;200,130</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000001</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000002</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000001</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000058">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000059">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000060">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[35]" type="UMLTransitionView" guid="TRV000000000000000000002">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">200,190;200,240</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000002</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000003</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000002</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000061">
+<XPD:ATTR name="Text" type="string">invalid</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000062">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000063">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[36]" type="UMLTransitionView" guid="TRV000000000000000000003">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">110,270;70,270;70,160;110,160</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000003</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000002</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000003</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000064">
+<XPD:ATTR name="Text" type="string">try again</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">20</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000065">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000066">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[37]" type="UMLTransitionView" guid="TRV000000000000000000004">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">290,170;320,170;320,380;290,380</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000004</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000004</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000002</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000067">
+<XPD:ATTR name="Text" type="string">valid</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">20</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000068">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000069">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[38]" type="UMLTransitionView" guid="TRV000000000000000000005">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">290,380;350,380;350,160;430,160</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000005</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000005</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000004</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000070">
+<XPD:ATTR name="Text" type="string">search/view books</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">20</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000071">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000072">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[39]" type="UMLTransitionView" guid="TRV000000000000000000006">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">520,190;515,240</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000006</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000006</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000005</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000073">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000074">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000075">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[40]" type="UMLTransitionView" guid="TRV000000000000000000007">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">490,265;580,370</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000007</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000007</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000006</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000076">
+<XPD:ATTR name="Text" type="string">[No]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000077">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000078">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[41]" type="UMLTransitionView" guid="TRV000000000000000000008">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">490,400;400,400;400,170;430,170</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000008</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000005</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000007</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000079">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000080">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000081">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[42]" type="UMLTransitionView" guid="TRV000000000000000000009">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">540,265;650,370</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000009</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000008</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000006</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000082">
+<XPD:ATTR name="Text" type="string">[Yes]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000083">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000084">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[43]" type="UMLTransitionView" guid="TRV000000000000000000010">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">745,400;715,450</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000010</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000009</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000008</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000085">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000086">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000087">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[44]" type="UMLTransitionView" guid="TRV000000000000000000011">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">690,475;660,475;660,180;610,180</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000011</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000005</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000009</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000088">
+<XPD:ATTR name="Text" type="string">[No]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">20</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000089">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000090">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[45]" type="UMLTransitionView" guid="TRV000000000000000000012">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">715,500;660,560</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000012</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000010</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000009</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000091">
+<XPD:ATTR name="Text" type="string">[Yes]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000092">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000093">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[46]" type="UMLTransitionView" guid="TRV000000000000000000013">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">660,630;645,670</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000013</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000011</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000010</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000094">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000095">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000096">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[47]" type="UMLTransitionView" guid="TRV000000000000000000014">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">620,695;590,710</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000014</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000012</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000011</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000097">
+<XPD:ATTR name="Text" type="string">[No]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000098">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000099">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[48]" type="UMLTransitionView" guid="TRV000000000000000000015">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">670,695;730,705</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000015</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000013</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000011</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000100">
+<XPD:ATTR name="Text" type="string">[Yes]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000101">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000102">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[49]" type="UMLTransitionView" guid="TRV000000000000000000016">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">830,740;825,780</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000016</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000014</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000013</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000103">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000104">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000105">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[50]" type="UMLTransitionView" guid="TRV000000000000000000017">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">800,805;790,880</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000017</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000015</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000014</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000106">
+<XPD:ATTR name="Text" type="string">[No]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000107">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000108">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[51]" type="UMLTransitionView" guid="TRV000000000000000000018">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">850,805;1015,880</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000018</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000016</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000014</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000109">
+<XPD:ATTR name="Text" type="string">[Yes]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000110">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000111">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[52]" type="UMLTransitionView" guid="TRV000000000000000000019">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1015,940;1015,990</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000019</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000017</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000016</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000112">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000113">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000114">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[53]" type="UMLTransitionView" guid="TRV000000000000000000020">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">290,400;350,400;350,420;1050,420;1100,390</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000020</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000018</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000004</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000115">
+<XPD:ATTR name="Text" type="string">return book</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">20</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000116">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000117">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[54]" type="UMLTransitionView" guid="TRV000000000000000000021">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1195,420;1185,470</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000021</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000019</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000018</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000118">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000119">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000120">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[55]" type="UMLTransitionView" guid="TRV000000000000000000022">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1160,495;1270,610</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000022</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000020</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000019</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000121">
+<XPD:ATTR name="Text" type="string">[No]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000122">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000123">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[56]" type="UMLTransitionView" guid="TRV000000000000000000023">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1180,640;1180,690</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000023</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000021</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000020</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000124">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000125">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000126">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[57]" type="UMLTransitionView" guid="TRV000000000000000000024">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1185,520;1300,520;1300,690;1200,690</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000024</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000021</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000019</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000127">
+<XPD:ATTR name="Text" type="string">[Yes]</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.57079632679490</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">20</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000128">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000129">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[58]" type="UMLTransitionView" guid="TRV000000000000000000025">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1180,750;1180,800</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000025</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000022</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000021</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000130">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000131">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000132">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[59]" type="UMLTransitionView" guid="TRV000000000000000000026">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">1180,860;1175,910</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000026</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000023</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000022</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000133">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000134">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000135">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[60]" type="UMLTransitionView" guid="TRV000000000000000000027">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">135,1070;285,1080</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000027</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000025</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000024</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000136">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000137">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000138">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[61]" type="UMLTransitionView" guid="TRV000000000000000000028">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">370,1105;420,1105</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000028</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000026</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000025</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000139">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000140">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000141">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[62]" type="UMLTransitionView" guid="TRV000000000000000000029">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">590,1105;640,1105</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000029</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000027</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000026</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000142">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000143">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000144">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[63]" type="UMLTransitionView" guid="TRV000000000000000000030">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">810,1105;860,1105</XPD:ATTR>
+<XPD:REF name="Model">TRN000000000000000000030</XPD:REF>
+<XPD:REF name="Head">NVW000000000000000000028</XPD:REF>
+<XPD:REF name="Tail">NVW000000000000000000027</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="LBL000000000000000000145">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LBL000000000000000000146">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="LBL000000000000000000147">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1.5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epMiddle</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:BODY>
+</XPD:PROJECT>
