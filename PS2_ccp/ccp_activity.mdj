@@ -1,0 +1,2408 @@
+{
+	"_type": "Project",
+	"_id": "PRJ000000000000000000001",
+	"name": "Credit Card Processing",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "MDL000000000000000000001",
+			"_parent": {
+				"$ref": "PRJ000000000000000000001"
+			},
+			"name": "Credit Card Processing Model",
+			"ownedElements": [
+				{
+					"_type": "UMLActivityDiagram",
+					"_id": "DGM000000000000000000001",
+					"_parent": {
+						"$ref": "MDL000000000000000000001"
+					},
+					"name": "Credit Card Processing",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "UMLSwimlaneView",
+							"_id": "LNV000000000000000000001",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "LAN000000000000000000001"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "LBL000000000000000000001",
+									"_parent": {
+										"$ref": "LNV000000000000000000001"
+									},
+									"lineColor": "#800000",
+									"fillColor": "#FFFFFF",
+									"font": "Arial;24;0",
+									"left": 216,
+									"top": 44,
+									"width": 440,
+									"height": 24,
+									"text": "Credit Card Applicant"
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;24;0",
+							"left": 216,
+							"top": 40,
+							"width": 440,
+							"height": 1120,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000001"
+							}
+						},
+						{
+							"_type": "UMLSwimlaneView",
+							"_id": "LNV000000000000000000002",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "LAN000000000000000000002"
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "LBL000000000000000000002",
+									"_parent": {
+										"$ref": "LNV000000000000000000002"
+									},
+									"lineColor": "#800000",
+									"fillColor": "#FFFFFF",
+									"font": "Arial;24;0",
+									"left": 700,
+									"top": 44,
+									"width": 469,
+									"height": 24,
+									"text": "Credit Card Processing System"
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;24;0",
+							"left": 700,
+							"top": 40,
+							"width": 469,
+							"height": 1120,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000002"
+							}
+						},
+						{
+							"_type": "UMLControlNodeView",
+							"_id": "NVW000000000000000000001",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000001"
+							},
+							"subViews": [
+								{
+									"_type": "NodeLabelView",
+									"_id": "AAAAAAGiHr2CPU8yGus=",
+									"_parent": {
+										"$ref": "NVW000000000000000000001"
+									},
+									"font": "Arial;13;0",
+									"left": 915.5,
+									"top": 93,
+									"height": 13,
+									"alpha": 0,
+									"distance": 0
+								},
+								{
+									"_type": "NodeLabelView",
+									"_id": "AAAAAAGiHr2CPU8zYCY=",
+									"_parent": {
+										"$ref": "NVW000000000000000000001"
+									},
+									"font": "Arial;13;0",
+									"left": 915.5,
+									"top": 93,
+									"height": 13,
+									"alpha": 0,
+									"distance": 0
+								},
+								{
+									"_type": "NodeLabelView",
+									"_id": "AAAAAAGiHr2CPU80/14=",
+									"_parent": {
+										"$ref": "NVW000000000000000000001"
+									},
+									"font": "Arial;13;0",
+									"left": 915.5,
+									"top": 93,
+									"height": 13,
+									"alpha": 0,
+									"distance": 0
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 896,
+							"top": 80,
+							"width": 40,
+							"height": 40
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000002",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000002"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000001",
+									"_parent": {
+										"$ref": "NVW000000000000000000002"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000002"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000004",
+											"_parent": {
+												"$ref": "CMP000000000000000000001"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -56,
+											"top": -76,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000003",
+											"_parent": {
+												"$ref": "CMP000000000000000000001"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 797,
+											"top": 159,
+											"width": 240,
+											"height": 11,
+											"text": "Bank System's Visitor Page"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CP081XVg=",
+											"_parent": {
+												"$ref": "CMP000000000000000000001"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -56,
+											"top": -76,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000005",
+											"_parent": {
+												"$ref": "CMP000000000000000000001"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -56,
+											"top": -76,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 792,
+									"top": 152,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000004"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000003"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CP081XVg="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000005"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 792,
+							"top": 152,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000001"
+							}
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000003",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000003"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000002",
+									"_parent": {
+										"$ref": "NVW000000000000000000003"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000003"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000007",
+											"_parent": {
+												"$ref": "CMP000000000000000000002"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -132,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000006",
+											"_parent": {
+												"$ref": "CMP000000000000000000002"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 813,
+											"top": 271,
+											"width": 240,
+											"height": 11,
+											"text": "Credit Cards Available"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CP083FF8=",
+											"_parent": {
+												"$ref": "CMP000000000000000000002"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -132,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000008",
+											"_parent": {
+												"$ref": "CMP000000000000000000002"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -132,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 808,
+									"top": 264,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000007"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000006"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CP083FF8="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000008"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 808,
+							"top": 264,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000002"
+							}
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000004",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000004"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000003",
+									"_parent": {
+										"$ref": "NVW000000000000000000004"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000004"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000010",
+											"_parent": {
+												"$ref": "CMP000000000000000000003"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 220,
+											"top": -168,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000009",
+											"_parent": {
+												"$ref": "CMP000000000000000000003"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 365,
+											"top": 183,
+											"width": 240,
+											"height": 11,
+											"text": "Applicant's Engaging"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CQE85pSE=",
+											"_parent": {
+												"$ref": "CMP000000000000000000003"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 220,
+											"top": -168,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000011",
+											"_parent": {
+												"$ref": "CMP000000000000000000003"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 220,
+											"top": -168,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 360,
+									"top": 176,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000010"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000009"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CQE85pSE="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000011"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 360,
+							"top": 176,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000003"
+							}
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000005",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000005"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000004",
+									"_parent": {
+										"$ref": "NVW000000000000000000005"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000005"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000013",
+											"_parent": {
+												"$ref": "CMP000000000000000000004"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 204,
+											"top": -248,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000012",
+											"_parent": {
+												"$ref": "CMP000000000000000000004"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 357,
+											"top": 343,
+											"width": 240,
+											"height": 11,
+											"text": "Picks desired Credit Card"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CQU877oQ=",
+											"_parent": {
+												"$ref": "CMP000000000000000000004"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 204,
+											"top": -248,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000014",
+											"_parent": {
+												"$ref": "CMP000000000000000000004"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 204,
+											"top": -248,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 352,
+									"top": 336,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000013"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000012"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CQU877oQ="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000014"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 352,
+							"top": 336,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000004"
+							}
+						},
+						{
+							"_type": "UMLControlNodeView",
+							"_id": "NVW000000000000000000006",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000006"
+							},
+							"subViews": [
+								{
+									"_type": "NodeLabelView",
+									"_id": "AAAAAAGiHr2CQk89T0s=",
+									"_parent": {
+										"$ref": "NVW000000000000000000006"
+									},
+									"font": "Arial;13;0",
+									"left": 468,
+									"top": 489.5,
+									"height": 13,
+									"alpha": 0,
+									"distance": 0
+								},
+								{
+									"_type": "NodeLabelView",
+									"_id": "AAAAAAGiHr2CQk8+reU=",
+									"_parent": {
+										"$ref": "NVW000000000000000000006"
+									},
+									"font": "Arial;13;0",
+									"left": 468,
+									"top": 489.5,
+									"height": 13,
+									"alpha": 0,
+									"distance": 0
+								},
+								{
+									"_type": "NodeLabelView",
+									"_id": "AAAAAAGiHr2CQk8/W9M=",
+									"_parent": {
+										"$ref": "NVW000000000000000000006"
+									},
+									"font": "Arial;13;0",
+									"left": 468,
+									"top": 489.5,
+									"height": 13,
+									"alpha": 0,
+									"distance": 0
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 392,
+							"top": 456,
+							"width": 153,
+							"height": 81
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000007",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000007"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000005",
+									"_parent": {
+										"$ref": "NVW000000000000000000007"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000007"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000016",
+											"_parent": {
+												"$ref": "CMP000000000000000000005"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -40,
+											"top": -472,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000015",
+											"_parent": {
+												"$ref": "CMP000000000000000000005"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 805,
+											"top": 471,
+											"width": 240,
+											"height": 11,
+											"text": "Show requirements needed"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CQ09AWfc=",
+											"_parent": {
+												"$ref": "CMP000000000000000000005"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -40,
+											"top": -472,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000017",
+											"_parent": {
+												"$ref": "CMP000000000000000000005"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -40,
+											"top": -472,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 800,
+									"top": 464,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000016"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000015"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CQ09AWfc="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000017"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 800,
+							"top": 464,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000005"
+							}
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000008",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000008"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000006",
+									"_parent": {
+										"$ref": "NVW000000000000000000008"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000008"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000019",
+											"_parent": {
+												"$ref": "CMP000000000000000000006"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 188,
+											"top": -276,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000018",
+											"_parent": {
+												"$ref": "CMP000000000000000000006"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 349,
+											"top": 639,
+											"width": 240,
+											"height": 11,
+											"text": "Compiles the requirements"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CRE9C8sg=",
+											"_parent": {
+												"$ref": "CMP000000000000000000006"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 188,
+											"top": -276,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000020",
+											"_parent": {
+												"$ref": "CMP000000000000000000006"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": 188,
+											"top": -276,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 344,
+									"top": 632,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000019"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000018"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CRE9C8sg="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000020"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 344,
+							"top": 632,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000006"
+							}
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000009",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000009"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000007",
+									"_parent": {
+										"$ref": "NVW000000000000000000009"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000009"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000022",
+											"_parent": {
+												"$ref": "CMP000000000000000000007"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -400,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000021",
+											"_parent": {
+												"$ref": "CMP000000000000000000007"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 813,
+											"top": 647,
+											"width": 240,
+											"height": 11,
+											"text": "Validating the information"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CRU9Eg/g=",
+											"_parent": {
+												"$ref": "CMP000000000000000000007"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -400,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000023",
+											"_parent": {
+												"$ref": "CMP000000000000000000007"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -400,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 808,
+									"top": 640,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000022"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000021"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CRU9Eg/g="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000023"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 808,
+							"top": 640,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000007"
+							}
+						},
+						{
+							"_type": "UMLActionView",
+							"_id": "NVW000000000000000000010",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000010"
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "CMP000000000000000000008",
+									"_parent": {
+										"$ref": "NVW000000000000000000010"
+									},
+									"model": {
+										"$ref": "NOD000000000000000000010"
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000025",
+											"_parent": {
+												"$ref": "CMP000000000000000000008"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -440,
+											"height": 11
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000024",
+											"_parent": {
+												"$ref": "CMP000000000000000000008"
+											},
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;1",
+											"left": 813,
+											"top": 767,
+											"width": 240,
+											"height": 11,
+											"text": "Display Confirmed Application"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiHr2CRU9GAFA=",
+											"_parent": {
+												"$ref": "CMP000000000000000000008"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -440,
+											"width": 202.962890625,
+											"height": 11,
+											"text": "(from Credit Card Processing Application)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "LBL000000000000000000026",
+											"_parent": {
+												"$ref": "CMP000000000000000000008"
+											},
+											"visible": false,
+											"lineColor": "#800000",
+											"fillColor": "#D0FDBB",
+											"font": "Arial;11;0",
+											"left": -24,
+											"top": -440,
+											"height": 11
+										}
+									],
+									"lineColor": "#800000",
+									"fillColor": "#D0FDBB",
+									"font": "Arial;11;0",
+									"left": 808,
+									"top": 760,
+									"width": 250,
+									"height": 23,
+									"stereotypeLabel": {
+										"$ref": "LBL000000000000000000025"
+									},
+									"nameLabel": {
+										"$ref": "LBL000000000000000000024"
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiHr2CRU9GAFA="
+									},
+									"propertyLabel": {
+										"$ref": "LBL000000000000000000026"
+									}
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 808,
+							"top": 760,
+							"width": 250,
+							"height": 50,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "CMP000000000000000000008"
+							}
+						},
+						{
+							"_type": "UMLFinalStateView",
+							"_id": "NVW000000000000000000011",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "NOD000000000000000000011"
+							},
+							"lineColor": "#800000",
+							"fillColor": "#D0FDBB",
+							"font": "Arial;11;0",
+							"left": 920,
+							"top": 864,
+							"width": 40,
+							"height": 40
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "TXV000000000000000000001",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;1",
+							"left": 408,
+							"top": 488,
+							"width": 180,
+							"height": 24,
+							"text": "Proceed transaction?"
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000001",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000001"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000028",
+									"_parent": {
+										"$ref": "TRV000000000000000000001"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000001"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 944,
+									"top": 128,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000027",
+									"_parent": {
+										"$ref": "TRV000000000000000000001"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000001"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 929,
+									"top": 129,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000029",
+									"_parent": {
+										"$ref": "TRV000000000000000000001"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000001"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 900,
+									"top": 130,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000002"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000001"
+							},
+							"lineStyle": 1,
+							"points": "915:120;916:151",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000027"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000028"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000029"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000002",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000002"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000031",
+									"_parent": {
+										"$ref": "TRV000000000000000000002"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000002"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 701,
+									"top": 212,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000030",
+									"_parent": {
+										"$ref": "TRV000000000000000000002"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000002"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 700,
+									"top": 197,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000032",
+									"_parent": {
+										"$ref": "TRV000000000000000000002"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000002"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 699,
+									"top": 168,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000004"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000002"
+							},
+							"lineStyle": 1,
+							"points": "791:183;610:193",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000030"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000031"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000032"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000003",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000003"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000034",
+									"_parent": {
+										"$ref": "TRV000000000000000000003"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000003"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 713,
+									"top": 209,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000033",
+									"_parent": {
+										"$ref": "TRV000000000000000000003"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000003"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 710,
+									"top": 224,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000035",
+									"_parent": {
+										"$ref": "TRV000000000000000000003"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000003"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 705,
+									"top": 253,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000003"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000004"
+							},
+							"lineStyle": 1,
+							"points": "610:225;807:263",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000033"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000034"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000035"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000004",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000004"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000037",
+									"_parent": {
+										"$ref": "TRV000000000000000000004"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000004"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 708,
+									"top": 348,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000036",
+									"_parent": {
+										"$ref": "TRV000000000000000000004"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000004"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 706,
+									"top": 333,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000038",
+									"_parent": {
+										"$ref": "TRV000000000000000000004"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000004"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 701,
+									"top": 304,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000005"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000003"
+							},
+							"lineStyle": 1,
+							"points": "807:308;602:340",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000036"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000037"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000038"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000005",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000005"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000040",
+									"_parent": {
+										"$ref": "TRV000000000000000000005"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000005"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 501,
+									"top": 416,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000039",
+									"_parent": {
+										"$ref": "TRV000000000000000000005"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000005"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 486,
+									"top": 415,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000041",
+									"_parent": {
+										"$ref": "TRV000000000000000000005"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000005"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 457,
+									"top": 414,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000006"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000005"
+							},
+							"lineStyle": 1,
+							"points": "474:386;470:455",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000039"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000040"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000041"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000006",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000006"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000043",
+									"_parent": {
+										"$ref": "TRV000000000000000000006"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000006"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 274,
+									"top": 422,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000042",
+									"_parent": {
+										"$ref": "TRV000000000000000000006"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000006"
+									},
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 344,
+									"top": 471,
+									"width": 23.22998046875,
+									"height": 11,
+									"alpha": -2.336196911199565,
+									"distance": 70.7248188403477,
+									"edgePosition": 1,
+									"text": " [No]"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000044",
+									"_parent": {
+										"$ref": "TRV000000000000000000006"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000006"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 318,
+									"top": 423,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000005"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000006"
+							},
+							"lineStyle": 1,
+							"points": "391:496;304:496;304:360;351:360",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000042"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000043"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000044"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000007",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000007"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000046",
+									"_parent": {
+										"$ref": "TRV000000000000000000007"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000007"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 671,
+									"top": 457,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000045",
+									"_parent": {
+										"$ref": "TRV000000000000000000007"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000007"
+									},
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 560,
+									"top": 463,
+									"width": 27.11328125,
+									"height": 11,
+									"alpha": -3.3856131777032688,
+									"distance": 101.6366075781753,
+									"edgePosition": 1,
+									"text": " [Yes]"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000047",
+									"_parent": {
+										"$ref": "TRV000000000000000000007"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000007"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 672,
+									"top": 501,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000007"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000006"
+							},
+							"lineStyle": 1,
+							"points": "545:495;799:490",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000045"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000046"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000047"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000008",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000008"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000049",
+									"_parent": {
+										"$ref": "TRV000000000000000000008"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000008"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 704,
+									"top": 595,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000048",
+									"_parent": {
+										"$ref": "TRV000000000000000000008"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000008"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 699,
+									"top": 581,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000050",
+									"_parent": {
+										"$ref": "TRV000000000000000000008"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000008"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 688,
+									"top": 552,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000008"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000007"
+							},
+							"lineStyle": 1,
+							"points": "853:514;536:631",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000048"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000049"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000050"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000009",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000009"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000052",
+									"_parent": {
+										"$ref": "TRV000000000000000000009"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000009"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 700,
+									"top": 625,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000051",
+									"_parent": {
+										"$ref": "TRV000000000000000000009"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000009"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 700,
+									"top": 640,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000053",
+									"_parent": {
+										"$ref": "TRV000000000000000000009"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000009"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 699,
+									"top": 669,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000009"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000008"
+							},
+							"lineStyle": 1,
+							"points": "594:658;807:662",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000051"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000052"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000053"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000010",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000010"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000055",
+									"_parent": {
+										"$ref": "TRV000000000000000000010"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000010"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 961,
+									"top": 718,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000054",
+									"_parent": {
+										"$ref": "TRV000000000000000000010"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000010"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 946,
+									"top": 718,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000056",
+									"_parent": {
+										"$ref": "TRV000000000000000000010"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000010"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 917,
+									"top": 719,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000010"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000009"
+							},
+							"lineStyle": 1,
+							"points": "932:690;932:759",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000054"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000055"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000056"
+							}
+						},
+						{
+							"_type": "UMLControlFlowView",
+							"_id": "TRV000000000000000000011",
+							"_parent": {
+								"$ref": "DGM000000000000000000001"
+							},
+							"model": {
+								"$ref": "TRN000000000000000000011"
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000058",
+									"_parent": {
+										"$ref": "TRV000000000000000000011"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000011"
+									},
+									"visible": null,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 965,
+									"top": 828,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 30,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000057",
+									"_parent": {
+										"$ref": "TRV000000000000000000011"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000011"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 950,
+									"top": 829,
+									"height": 11,
+									"alpha": 1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "LBL000000000000000000059",
+									"_parent": {
+										"$ref": "TRV000000000000000000011"
+									},
+									"model": {
+										"$ref": "TRN000000000000000000011"
+									},
+									"visible": false,
+									"fillColor": "#FFFFFF",
+									"font": "Arial;11;0",
+									"left": 921,
+									"top": 832,
+									"height": 11,
+									"alpha": -1.5707963267949,
+									"distance": 15,
+									"edgePosition": 1
+								}
+							],
+							"lineColor": "#800000",
+							"fillColor": "#FFFFFF",
+							"font": "Arial;11;0",
+							"head": {
+								"$ref": "NVW000000000000000000011"
+							},
+							"tail": {
+								"$ref": "NVW000000000000000000010"
+							},
+							"lineStyle": 1,
+							"points": "934:810;938:863",
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "LBL000000000000000000057"
+							},
+							"stereotypeLabel": {
+								"$ref": "LBL000000000000000000058"
+							},
+							"propertyLabel": {
+								"$ref": "LBL000000000000000000059"
+							}
+						}
+					]
+				},
+				{
+					"_type": "UMLActivity",
+					"_id": "ACT000000000000000000001",
+					"_parent": {
+						"$ref": "MDL000000000000000000001"
+					},
+					"name": "Credit Card Processing Application",
+					"nodes": [
+						{
+							"_type": "UMLInitialNode",
+							"_id": "NOD000000000000000000001",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Start"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000002",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Bank System's Visitor Page"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000003",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Credit Cards Available"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000004",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Applicant's Engaging"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000005",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Picks desired Credit Card"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "NOD000000000000000000006",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Proceed transaction?"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000007",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Show requirements needed"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000008",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Compiles the requirements"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000009",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Validating the information"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "NOD000000000000000000010",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Display Confirmed Application"
+						},
+						{
+							"_type": "UMLActivityFinalNode",
+							"_id": "NOD000000000000000000011",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Final"
+						}
+					],
+					"edges": [
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000001",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000001"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000002"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000002",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000002"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000004"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000003",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000004"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000003"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000004",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000003"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000005"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000005",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000005"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000006"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000006",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000006"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000005"
+							},
+							"guard": "No"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000007",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000006"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000007"
+							},
+							"guard": "Yes"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000008",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000007"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000008"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000009",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000008"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000009"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000010",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000009"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000010"
+							}
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "TRN000000000000000000011",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"source": {
+								"$ref": "NOD000000000000000000010"
+							},
+							"target": {
+								"$ref": "NOD000000000000000000011"
+							}
+						}
+					],
+					"groups": [
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "LAN000000000000000000001",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Credit Card Applicant"
+						},
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "LAN000000000000000000002",
+							"_parent": {
+								"$ref": "ACT000000000000000000001"
+							},
+							"name": "Credit Card Processing System"
+						}
+					]
+				}
+			]
+		}
+	]
+}
